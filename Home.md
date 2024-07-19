@@ -1,4 +1,5 @@
 * [功能介绍](https://github.com/Mattoids/flarum-ext-store/wiki/%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
-* [添加商品](https://github.com/Mattoids/flarum-ext-store/wiki/%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
-* [管理商品](https://github.com/Mattoids/flarum-ext-store/wiki/%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
-* [购买商品](https://github.com/Mattoids/flarum-ext-store/wiki/%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
+* [安装说明](https://github.com/Mattoids/flarum-ext-store/wiki/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E)
+* [添加商品](https://github.com/Mattoids/flarum-ext-store/wiki/%E5%95%86%E5%93%81%E6%B7%BB%E5%8A%A0)
+* [管理商品](https://github.com/Mattoids/flarum-ext-store/wiki/%E7%AE%A1%E7%90%86%E5%95%86%E5%93%81)
+* [购买商品](https://github.com/Mattoids/flarum-ext-store/wiki/%E8%B4%AD%E4%B9%B0%E5%95%86%E5%93%81)
